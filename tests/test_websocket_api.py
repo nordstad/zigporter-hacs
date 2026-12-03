@@ -46,14 +46,20 @@ from custom_components.zigporter.websocket_api import (
 )
 
 
-def _registry(*devices):
-    """Fake device registry: devices are (device_id, {(domain, identifier), ...}[, extra])."""
+def _registry(*devices, legacy=False):
+    """Fake device registry: devices are (device_id, {(domain, identifier), ...}[, extra]).
+
+    Iterating `devices` yields the entries, as in current Home Assistant. With
+    `legacy=True` it is a plain mapping whose iteration yields device ids, as in
+    older releases.
+    """
     reg = MagicMock()
-    reg.devices = {
+    entries = {
         dev[0]: SimpleNamespace(id=dev[0], identifiers=dev[1], **(dev[2] if len(dev) > 2 else {}))
         for dev in devices
     }
-    reg.async_get = reg.devices.get
+    reg.devices = entries if legacy else list(entries.values())
+    reg.async_get = entries.get
     return reg
 
 
@@ -1268,6 +1274,20 @@ def test_device_ids_same_device_twice_kept():
             },
         )
     ):
+        assert _device_ids(MagicMock(), BACKEND_Z2M, [Z2M_ADDR]) == {Z2M_ADDR: A}
+
+
+def test_device_ids_skips_identifiers_that_are_not_pairs():
+    with _patch_registry(
+        (B, {("other", "x", "extra"), ("single",), ("other", 42)}),
+        (A, {("mqtt", "zigbee2mqtt_0x00124b0001abcdef"), ("mqtt", "a", "b")}),
+    ):
+        assert _device_ids(MagicMock(), BACKEND_Z2M, [Z2M_ADDR]) == {Z2M_ADDR: A}
+
+
+def test_device_ids_legacy_registry_mapping():
+    reg = _registry((A, {("mqtt", "zigbee2mqtt_0x00124b0001abcdef")}), legacy=True)
+    with patch("custom_components.zigporter.websocket_api.dr.async_get", return_value=reg):
         assert _device_ids(MagicMock(), BACKEND_Z2M, [Z2M_ADDR]) == {Z2M_ADDR: A}
 
 

@@ -434,8 +434,15 @@ def _device_ids(hass: HomeAssistant, backend: str | None, node_ieees: list[str])
     wanted = {_ieee_key(ieee): ieee for ieee in node_ieees}
     found: dict[str, str] = {}
     ambiguous: set[str] = set()
-    for device in dr.async_get(hass).devices.values():
-        for domain, identifier in device.identifiers:
+    registry = dr.async_get(hass)
+    for item in registry.devices:
+        # Older HA releases expose `devices` as a mapping, so iterating gives device ids.
+        device = registry.async_get(item) if isinstance(item, str) else item
+        for pair in device.identifiers:
+            # Other integrations may store identifiers that are not (domain, id) pairs.
+            if len(pair) != 2 or not all(isinstance(part, str) for part in pair):
+                continue
+            domain, identifier = pair
             key = _registry_ieee(backend, domain, identifier)
             if key is None or key not in wanted:
                 continue
