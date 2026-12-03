@@ -6,9 +6,9 @@
   "codeowners": ["@nordstad"],
   "config_flow": true,
   "dependencies": ["frontend", "http"],
-  "documentation": "https://github.com/nordstad/zigporter-hacs",
+  "documentation": "https://github.com/nordstad/zigporter-ha",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/nordstad/zigporter-hacs/issues",
+  "issue_tracker": "https://github.com/nordstad/zigporter-ha/issues",
   "requirements": [],
   "version": "0.11.1b1"
 }

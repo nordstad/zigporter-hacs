@@ -16,13 +16,13 @@ repository.
 The button below opens Zigporter in the Marketplace and requires My Home
 Assistant to be configured:
 
-[![Open Zigporter in the Home Assistant Marketplace or HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=nordstad&repository=zigporter-hacs&category=integration)
+[![Open Zigporter in the Home Assistant Marketplace or HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=nordstad&repository=zigporter-ha&category=integration)
 
 If the repository is not added automatically:
 
 1. Go to **Settings → Marketplace** and select **Custom repositories** from the
    three-dot menu.
-2. Add `nordstad/zigporter-hacs` with the type **Integration**.
+2. Add `nordstad/zigporter-ha` with the type **Integration**.
 
 Then find Zigporter in the Marketplace, install it, and restart Home Assistant.
 
@@ -31,7 +31,7 @@ Then find Zigporter in the Marketplace, install it, and restart Home Assistant.
 On Home Assistant versions older than 2026.11, use HACS instead:
 
 1. Open HACS and select **Custom repositories** from the three-dot menu.
-2. Add `nordstad/zigporter-hacs` with the type **Integration**.
+2. Add `nordstad/zigporter-ha` with the type **Integration**.
 3. Find Zigporter and install it.
 4. Restart Home Assistant.
 

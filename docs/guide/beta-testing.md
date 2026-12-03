@@ -22,7 +22,7 @@ The **Pre-release** switch is provided by HACS (or the Marketplace in Home Assis
 
 ## Report problems
 
-[Open an issue](https://github.com/nordstad/zigporter-hacs/issues) and include:
+[Open an issue](https://github.com/nordstad/zigporter-ha/issues) and include:
 
 - The Zigporter version (for example `0.10.0b1`)
 - What you did and what you expected
