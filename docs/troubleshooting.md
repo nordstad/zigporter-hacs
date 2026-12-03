@@ -137,5 +137,5 @@ Restart HA, then check **Settings → System → Logs** for detailed scan progre
 
 ## Getting help
 
-- [GitHub Issues](https://github.com/nordstad/zigporter-hacs/issues) — bug reports and feature requests
+- [GitHub Issues](https://github.com/nordstad/zigporter-ha/issues) — bug reports and feature requests
 - Check existing issues before filing — your problem may already be tracked

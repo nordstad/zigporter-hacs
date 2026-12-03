@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://hacs.xyz"><img src="https://img.shields.io/badge/HACS-Custom-orange.svg" alt="HACS"></a>
-  <a href="https://github.com/nordstad/zigporter-hacs/releases"><img src="https://img.shields.io/github/v/release/nordstad/zigporter-hacs" alt="Release"></a>
-  <a href="https://github.com/nordstad/zigporter-hacs/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/nordstad/zigporter-hacs/validate.yml?label=validate" alt="Validate"></a>
-  <a href="https://github.com/nordstad/zigporter-hacs/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nordstad/zigporter-hacs" alt="License"></a>
+  <a href="https://github.com/nordstad/zigporter-ha/releases"><img src="https://img.shields.io/github/v/release/nordstad/zigporter-ha" alt="Release"></a>
+  <a href="https://github.com/nordstad/zigporter-ha/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/nordstad/zigporter-ha/validate.yml?label=validate" alt="Validate"></a>
+  <a href="https://github.com/nordstad/zigporter-ha/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nordstad/zigporter-ha" alt="License"></a>
 </p>
 
 Zigbee network topology map for Home Assistant. Visualize your mesh network with LQI signal quality indicators, routing paths, and device hierarchy — rendered as a radial SVG directly in your Lovelace dashboard.

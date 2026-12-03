@@ -1,9 +1,9 @@
 [project]
-site_name = "zigporter-hacs"
+site_name = "zigporter-ha"
 site_description = "Zigbee network topology map for Home Assistant — radial SVG visualization with LQI signal quality"
 site_author = "Even Nordstad"
-site_url = "https://nordstad.github.io/zigporter-hacs"
-repo_url = "https://github.com/nordstad/zigporter-hacs"
+site_url = "https://nordstad.github.io/zigporter-ha"
+repo_url = "https://github.com/nordstad/zigporter-ha"
 
 nav = [
   { "Home" = "index.md" },

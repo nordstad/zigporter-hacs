@@ -617,7 +617,7 @@ class ZigporterNetworkMapCard extends LitElement {
             </button>
             <a
               class="action-btn"
-              href="https://nordstad.github.io/zigporter-hacs/"
+              href="https://nordstad.github.io/zigporter-ha/"
               target="_blank"
               rel="noopener"
               title="Documentation"
