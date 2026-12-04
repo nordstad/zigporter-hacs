@@ -102,7 +102,7 @@ Click **Configure** on the integration to adjust:
 | MQTT topic | `zigbee2mqtt` | Topic prefix for Z2M |
 | Warning LQI | 50 | Links below this show yellow |
 | Critical LQI | 20 | Links below this show red |
-| Scan timeout | 1000s | Max wait for network scan (60–1200s) |
+| Scan timeout | 1000s | Max wait for network scan (60–1800s) |
 | Cache TTL | 0 | Seconds to cache the map (0 = manual refresh only) |
 | Hop colors | *(built-in palette)* | Four custom ring gradient colors ([details](https://nordstad.github.io/zigporter-ha/guide/colors/)) |
 | Hop opacity | 0.90 | Opacity of hop ring fills (0.1–1.0) |
