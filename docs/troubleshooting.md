@@ -51,7 +51,7 @@ Home Assistant supports one ZHA setup, so Zigporter allows one ZHA entry. Edit t
 
 Large Zigbee networks (50+ devices) can take several minutes to scan. The Z2M coordinator queries each device sequentially.
 
-**Fix:** Increase the scan timeout in integration options (default: 1000s, range: 60–1200s).
+**Fix:** Increase the scan timeout in integration options (default: 1000s, range: 60–1800s).
 
 Typical scan times by network size:
 
